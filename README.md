@@ -5,7 +5,7 @@
 - 📫 How to reach me:  
   - Email: shafqatameen316@gmail.com  
   - LinkedIn: [Shafqat Ameen Mir](https://www.linkedin.com/in/shafqatameenmir/)  
-  - Website: [meerinvestment.online](https://meerinvestment.online/)  
+  - Website: [broskieshub](https://broskieshub.com/)  
 - 😄 Pronouns: He/Him  
 - ⚡ Fun fact: I’m a stock market enthusiast, co-managing a scrap recycling startup, and love solving coding challenges on LeetCode! 🚀  
 
